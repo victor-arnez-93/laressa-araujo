@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Laressa Araújo | Links</title>
+    <meta
+      name="description"
+      content="Treino, consultoria online, cupons e Loja da Lare em um lugar só."
+    />
+    <meta property="og:title" content="Laressa Araújo | Personal trainer e consultoria online" />
+    <meta property="og:image" content="img/compartilhar.jpg" />
+    <meta name="theme-color" content="#3e6549" />
+    <link rel="icon" href="img/icone.svg" type="image/svg+xml" />
+    <style>
+      @font-face {
+        font-family: Anton;
+        src: url(fonts/anton.woff2) format("woff2");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Assinatura;
+        src: url(fonts/assinatura.woff2) format("woff2");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Instrument;
+        src: url(fonts/instrument.woff2) format("woff2");
+        font-weight: 400 700;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: FAB;
+        src: url(fonts/fa-brands-400.woff2) format("woff2");
+        font-display: block;
+      }
+      @font-face {
+        font-family: FAS;
+        src: url(fonts/fa-solid-900.woff2) format("woff2");
+        font-weight: 900;
+        font-display: block;
+      }
+      :root {
+        --verde: #3e6549;
+        --verde-f: #2c4a35;
+        --papel: #f3f4ee;
+        --tinta: #18221b;
+        --pista: #b9502f;
+        --sol: #efc66b;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        font:
+          400 1.0625rem/1.6 Instrument,
+          system-ui,
+          sans-serif;
+        color: var(--tinta);
+        background: var(--papel) url(img/papel.webp) 0 0/420px;
+        overflow-x: clip;
+      }
+      img,
+      video {
+        display: block;
+        max-width: 100%;
+      }
+      a {
+        color: inherit;
+      }
+      .fab {
+        font-family: FAB;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1;
+      }
+      .fas {
+        font-family: FAS;
+        font-style: normal;
+        font-weight: 900;
+        line-height: 1;
+      }
+      h1,
+      h2,
+      h3,
+      .an {
+        font-family: Anton, Impact, sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+        line-height: 1.08;
+        text-wrap: balance;
+      }
+      .ass {
+        font-family: Assinatura, cursive;
+        font-weight: 400;
+        text-transform: none;
+        line-height: 1;
+      }
+      .j {
+        text-align: justify;
+        -webkit-hyphens: auto;
+        hyphens: auto;
+        text-wrap: pretty;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.65em;
+        min-height: 56px;
+        padding: 0.7rem 1.6rem;
+        font:
+          600 1.0625rem/1.2 Instrument,
+          sans-serif;
+        text-decoration: none;
+        text-align: center;
+        cursor: pointer;
+        border: 2px solid transparent;
+        transition:
+          transform 0.2s,
+          background 0.2s,
+          color 0.2s,
+          box-shadow 0.2s;
+      }
+      .btn .fab,
+      .btn .fas {
+        font-size: 1.25em;
+      }
+      .p {
+        background: var(--verde);
+        color: var(--papel);
+        border-radius: 6px;
+        box-shadow: 5px 5px 0 var(--tinta);
+      }
+      .p:hover {
+        transform: translate(3px, 3px);
+        box-shadow: 2px 2px 0 var(--tinta);
+      }
+      .s {
+        border-color: currentColor;
+        border-radius: 99px;
+        background: none;
+        color: var(--tinta);
+      }
+      .s:hover {
+        background: var(--tinta);
+        color: var(--papel);
+      }
+      .esc .p {
+        background: var(--papel);
+        color: var(--verde-f);
+      }
+      .esc .s {
+        color: var(--papel);
+      }
+      .esc .s:hover {
+        background: var(--papel);
+        color: var(--tinta);
+      }
+      :focus-visible {
+        outline: 3px solid var(--sol);
+        outline-offset: 3px;
+      }
+      .flut {
+        position: fixed;
+        right: max(14px, env(safe-area-inset-right));
+        bottom: max(14px, env(safe-area-inset-bottom));
+        z-index: 50;
+        display: grid;
+        gap: 10px;
+      }
+      .flut a {
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        text-decoration: none;
+        font-size: 1.65rem;
+        color: #fff;
+        background: #1fa855;
+        box-shadow: 0 4px 14px rgba(24, 34, 27, 0.35);
+        transition: transform 0.2s;
+      }
+      .flut a:hover {
+        transform: scale(1.07);
+      }
+      .js .flut .topo {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .js .flut .topo.on {
+        opacity: 1;
+        visibility: visible;
+      }
+      .flut .topo {
+        background: var(--papel);
+        color: var(--verde-f);
+        font-size: 1.15rem;
+        border: 2px solid var(--verde-f);
+      }
+      .abre {
+        position: fixed;
+        inset: 0;
+        z-index: 99;
+        display: grid;
+        place-items: center;
+        background: var(--verde) url(img/papel-verde.webp) 0 0/420px;
+        color: var(--papel);
+        pointer-events: none;
+        animation: sobe 0.7s 0.95s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+      }
+      .abre span {
+        font-size: clamp(5rem, 16vw, 11rem);
+        padding: 0.2em 0.4em;
+        clip-path: inset(0 100% 0 0);
+        animation: escreve 0.8s 0.1s ease-out forwards;
+      }
+      @keyframes escreve {
+        to {
+          clip-path: inset(0 0 0 0);
+        }
+      }
+      @keyframes sobe {
+        to {
+          transform: translateY(-101%);
+          visibility: hidden;
+        }
+      }
+      .js .r {
+        opacity: 0;
+        transform: translateY(26px);
+        transition:
+          opacity 0.7s,
+          transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .js .r.v {
+        opacity: 1;
+        transform: none;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation-duration: 0.01s !important;
+          animation-delay: 0s !important;
+          transition: none !important;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+        .js .r {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .aviso {
+        position: fixed;
+        left: 50%;
+        bottom: 24px;
+        z-index: 60;
+        width: max-content;
+        max-width: calc(100% - 170px);
+        padding: 0.8rem 1.2rem;
+        background: var(--sol);
+        color: var(--tinta);
+        font-weight: 600;
+        line-height: 1.35;
+        text-align: center;
+        border: 2px solid var(--tinta);
+        transform: translate(-50%, 160%);
+        visibility: hidden;
+        transition:
+          transform 0.3s,
+          visibility 0.3s;
+        overflow-wrap: anywhere;
+      }
+      .aviso.on {
+        transform: translate(-50%, 0);
+        visibility: visible;
+      }
+
+      body {
+        background: var(--verde) url(img/papel-verde.webp) 0 0/420px;
+        color: var(--papel);
+      }
+      .g {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        min-height: 100svh;
+      }
+      .foto {
+        position: sticky;
+        top: 0;
+        height: 100svh;
+        overflow: hidden;
+        background: #1a1f1b;
+      }
+      .foto img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 38%;
+      }
+      main {
+        padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 5vw, 5rem) 2rem;
+        max-width: 720px;
+        width: 100%;
+      }
+      h1 {
+        position: relative;
+        font-size: clamp(5.4rem, 11.6vw, 10.5rem);
+        line-height: 1.12;
+        white-space: nowrap;
+      }
+      h1 .ass {
+        position: absolute;
+        left: 3.1em;
+        top: 1.95em;
+        font-size: 0.5em;
+        line-height: 1;
+        color: var(--sol);
+        transform: rotate(-7deg);
+      }
+      .sub {
+        font-weight: 600;
+        font-size: 1.2rem;
+        margin: calc(clamp(5.4rem, 11.6vw, 10.5rem) * 0.42) 0 0.7rem;
+      }
+      .sub + p {
+        max-width: 32rem;
+        margin-bottom: 1.7rem;
+      }
+      .bs {
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+        gap: 1rem;
+        margin-bottom: 2.2rem;
+      }
+      .lk {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 0.1rem 1.1rem;
+        align-items: center;
+        padding: 1rem 0;
+        border-top: 2px solid rgba(243, 244, 238, 0.35);
+        text-decoration: none;
+        transition: padding 0.25s;
+      }
+      .lk:hover {
+        padding-left: 0.6rem;
+      }
+      .lk > i:first-child {
+        font-size: 1.5rem;
+        width: 1.4em;
+        text-align: center;
+        grid-row: 1/3;
+      }
+      .lk b {
+        font: 400 1.3rem/1.25 Anton;
+        text-transform: uppercase;
+        letter-spacing: 0.01em;
+      }
+      .lk span {
+        overflow-wrap: anywhere;
+        grid-column: 2;
+        font-size: 1rem;
+        line-height: 1.4;
+      }
+      .lk > i:last-child {
+        grid-column: 3;
+        grid-row: 1/3;
+      }
+      h2 {
+        font-size: 1.9rem;
+        margin: 2.2rem 0 1rem;
+      }
+      .tk {
+        display: grid;
+        gap: 0.8rem;
+      }
+      .tk button {
+        all: unset;
+        box-sizing: border-box;
+        cursor: pointer;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0.1rem 1rem;
+        align-items: center;
+        background: var(--papel) url(img/papel.webp) 0 0/420px;
+        color: var(--tinta);
+        padding: 0.8rem 1.1rem;
+        border-left: 12px dotted var(--verde);
+      }
+      .tk button:focus-visible {
+        outline: 3px solid var(--sol);
+      }
+      .tk b {
+        font: 400 1.5rem/1.25 Anton;
+        color: var(--verde-f);
+      }
+      .tk u {
+        grid-column: 2;
+        grid-row: 1/3;
+        text-decoration: none;
+        font-weight: 600;
+        display: flex;
+        gap: 0.5em;
+        align-items: center;
+      }
+      .tri {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.8rem;
+      }
+      .tri a {
+        text-decoration: none;
+        font: 400 min(1.15rem, 5.2vw)/1.3 Anton;
+        text-transform: uppercase;
+      }
+      .tri img {
+        width: 100%;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+        margin-bottom: 0.5rem;
+        border: 5px solid var(--papel);
+      }
+      footer {
+        text-align: center;
+        padding: 2rem 3.8rem 0;
+      }
+      footer p {
+        font-size: 0.95rem;
+        line-height: 1.55;
+      }
+      footer div {
+        display: flex;
+        justify-content: center;
+        gap: 0.3rem;
+      }
+      footer div a {
+        width: 46px;
+        height: 46px;
+        display: grid;
+        place-items: center;
+        font-size: 1.4rem;
+        text-decoration: none;
+      }
+      @media (max-width: 820px) {
+        .g {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .foto {
+          position: relative;
+          height: min(112vw, 60svh);
+        }
+        .foto img {
+          object-position: 50% 22%;
+        }
+        main {
+          padding-top: 0;
+          max-width: none;
+        }
+        h1 {
+          font-size: 28.5vw;
+          margin-top: -0.42em;
+          text-align: center;
+        }
+        h1 .ass {
+          top: 2em;
+          left: auto;
+          right: 0.1em;
+          font-size: 0.5em;
+        }
+        .sub {
+          text-align: center;
+          margin-top: 12vw;
+        }
+        .bs {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+      .bs .btn {
+        padding-inline: 0.8rem;
+      }
+    </style>
+  </head>
+  <body id="topo">
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <div class="abre" aria-hidden="true"><span class="ass">Laressa</span></div>
+    <div class="g">
+      <div class="foto">
+        <img
+          src="img/lare-estudio.webp"
+          width="1290"
+          height="1926"
+          alt="Laressa Araújo sorrindo no estúdio de treino"
+        />
+      </div>
+      <main class="esc">
+        <h1>Laressa<span class="ass"> Araújo</span></h1>
+        <p class="sub">Personal trainer e consultoria online</p>
+        <p class="j">
+          Treino, corrida e marmita que cabem na vida de verdade. Pode chamar de Lare, com E mesmo.
+        </p>
+        <div class="bs">
+          <a
+            class="btn p"
+            href="https://wa.me/556196625525?text=Oi%2C%20Lare%21%20Vim%20pela%20bio%20e%20quero%20treinar%20com%20voc%C3%AA."
+            target="_blank"
+            rel="noopener"
+            ><i class="fab" aria-hidden="true">&#xf232;</i> Vem treinar comigo</a
+          ><a class="btn s" href="site/index.html">Conhecer o site</a>
+        </div>
+        <a class="lk" href="https://collshp.com/lojadalare" target="_blank" rel="noopener"
+          ><i class="fas" aria-hidden="true">&#xf290;</i><b>Loja da Lare</b
+          ><span>Pra suas marmitas e sua casa</span><i class="fas" aria-hidden="true">&#xf061;</i></a
+        >
+        <a class="lk" href="https://www.instagram.com/laressaa/" target="_blank" rel="noopener"
+          ><i class="fab" aria-hidden="true">&#xf16d;</i><b>Instagram</b><span>@laressaa</span
+          ><i class="fas" aria-hidden="true">&#xf061;</i></a
+        >
+        <a class="lk" href="https://www.tiktok.com/@larearaujo" target="_blank" rel="noopener"
+          ><i class="fab" aria-hidden="true">&#xe07b;</i><b>TikTok</b
+          ><span>Receitas e treino, @larearaujo</span><i class="fas" aria-hidden="true">&#xf061;</i></a
+        >
+        <a class="lk" href="https://app.playnest.com.br/laressaa" target="_blank" rel="noopener"
+          ><i class="fas" aria-hidden="true">&#xe473;</i><b>Mídia kit</b
+          ><span>Pra marcas que querem parceria</span><i class="fas" aria-hidden="true">&#xf061;</i></a
+        >
+        <a class="lk" href="mailto:laressa.personal@gmail.com"
+          ><i class="fas" aria-hidden="true">&#xf0e0;</i><b>E-mail</b
+          ><span>laressa.personal@gmail.com</span><i class="fas" aria-hidden="true">&#xf061;</i></a
+        >
+        <h2>Meus cupons</h2>
+        <div class="tk">
+          <button data-c="LARESSA">
+            <b>LARESSA</b><span>Kaisan, roupa de treino</span
+            ><u
+              ><i class="fas" aria-hidden="true">&#xf0c5;</i> <span aria-live="polite">Copiar</span></u
+            ></button
+          ><button data-c="LARESSA">
+            <b>LARESSA</b><span>Growth, suplementos</span
+            ><u
+              ><i class="fas" aria-hidden="true">&#xf0c5;</i> <span aria-live="polite">Copiar</span></u
+            ></button
+          ><button data-c="LARESSA10">
+            <b>LARESSA10</b><span>Mimeria, pra levar a marmita</span
+            ><u><i class="fas" aria-hidden="true">&#xf0c5;</i> <span aria-live="polite">Copiar</span></u>
+          </button>
+        </div>
+        <h2>Um pouco do dia a dia</h2>
+        <div class="tri">
+          <a href="site/index.html#treino"
+            ><img src="img/academia.webp" loading="lazy" alt="Laressa na academia" />Treino</a
+          ><a href="site/index.html#corrida"
+            ><img src="img/corrida-2.webp" loading="lazy" alt="Laressa correndo no parque" />Corrida</a
+          ><a href="site/index.html#marmita"
+            ><img
+              src="img/marmita-mesa.webp"
+              loading="lazy"
+              alt="Laressa com as marmitas da semana"
+            />Marmita</a
+          >
+        </div>
+        <footer>
+          <p>Laressa Araújo</p>
+          <p>Brasília, DF</p>
+          <p>#LareClub</p>
+        </footer>
+      </main>
+    </div>
+    <div class="flut">
+      <a class="topo" href="#topo" aria-label="Voltar ao topo"
+        ><i class="fas" aria-hidden="true">&#xf062;</i></a
+      ><a
+        href="https://wa.me/556196625525?text=Oi%2C%20Lare%21%20Vim%20pela%20bio%20e%20quero%20treinar%20com%20voc%C3%AA."
+        aria-label="Chamar no WhatsApp"
+        target="_blank"
+        rel="noopener"
+        ><i class="fab" aria-hidden="true">&#xf232;</i></a
+      >
+    </div>
+    <script>
+      (function () {
+        var d = document;
+        d.querySelectorAll(".tk button").forEach(function (b) {
+          b.onclick = function () {
+            var s = b.querySelector("[aria-live]"),
+              c = b.dataset.c;
+            function ok() {
+              s.textContent = "Copiado!";
+              setTimeout(function () {
+                s.textContent = "Copiar";
+              }, 1800);
+            }
+            function velho() {
+              var a = d.createElement("textarea");
+              a.value = c;
+              a.style.position = "fixed";
+              a.style.opacity = 0;
+              d.body.appendChild(a);
+              a.select();
+              d.execCommand("copy");
+              a.remove();
+              ok();
+            }
+            if (navigator.clipboard && window.isSecureContext)
+              navigator.clipboard.writeText(c).then(ok, velho);
+            else velho();
+          };
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var t = document.querySelector(".topo");
+        function f() {
+          t.classList.toggle("on", scrollY > 300);
+        }
+        addEventListener("scroll", f, { passive: true });
+        f();
+      })();
+    </script>
+    <div class="aviso" role="status"></div>
+    <script>
+      (function () {
+        var aviso = document.querySelector(".aviso"),
+          espera;
+        function mostrar(texto) {
+          aviso.textContent = texto;
+          aviso.classList.add("on");
+          clearTimeout(espera);
+          espera = setTimeout(function () {
+            aviso.classList.remove("on");
+          }, 3500);
+        }
+        function copiarAntigo(texto) {
+          var campo = document.createElement("textarea");
+          campo.value = texto;
+          campo.style.position = "fixed";
+          campo.style.opacity = 0;
+          document.body.appendChild(campo);
+          campo.select();
+          document.execCommand("copy");
+          campo.remove();
+        }
+        document.querySelectorAll('a[href^="mailto:"]').forEach(function (link) {
+          link.addEventListener("click", function () {
+            var email = link.href.replace("mailto:", "").split("?")[0];
+            function ok() {
+              mostrar("E-mail copiado: " + email);
+            }
+            if (navigator.clipboard && window.isSecureContext) {
+              navigator.clipboard.writeText(email).then(ok, function () {
+                copiarAntigo(email);
+                ok();
+              });
+            } else {
+              copiarAntigo(email);
+              ok();
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
